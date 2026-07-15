@@ -1,0 +1,29 @@
+# Virtual environments
+venv/
+**/venv/
+.venv/
+**/ENV/
+
+# Python caching & bytecode
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# IDE and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Local/OS files
+.DS_Store
+Thumbs.db
